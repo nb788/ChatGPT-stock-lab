@@ -2181,7 +2181,7 @@ GRAG,Leverage Shares 2X Long GRAB Daily ETF,NASDAQ
 GRAL,"GRAIL, Inc. - Common Stock",NASDAQ
 GRAN,Grande Group Limited - Class A Ordinary Shares,NASDAQ
 GRCE,"Grace Therapeutics, Inc. - Common Stock",NASDAQ
-GRDX,GridAI Technologies Corp.  - Common Stock,NASDAQ
+GRDX,GridAI Power Corp. - Common Stock,NASDAQ
 GRFS,"Grifols, S.A. - American Depositary Shares",NASDAQ
 GRI,"GRI Bio, Inc. - Common Stock",NASDAQ
 GRID,First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund,NASDAQ
@@ -2290,7 +2290,6 @@ HCMAW,HCM III Acquisition Corp. - Warrants,NASDAQ
 HCOP,Hartford Hybrid and Credit Opportunities ETF,NASDAQ
 HCOW,Amplify COWS Covered Call ETF,NASDAQ
 HCSG,"Healthcare Services Group, Inc. - Common Stock",NASDAQ
-HCTI,"Healthcare Triangle, Inc. - Common Stock",NASDAQ
 HCWB,HCW Biologics Inc. - Common Stock,NASDAQ
 HDL,SUPER HI INTERNATIONAL HOLDING LTD. - American Depositary Shares,NASDAQ
 HDRN,"Hadron Energy, Inc. - Common Stock",NASDAQ
@@ -2385,6 +2384,7 @@ HTHT,H World Group Limited - American Depositary Shares,NASDAQ
 HTLD,"Heartland Express, Inc. - Common Stock",NASDAQ
 HTLM,HomesToLife Ltd - Ordinary Shares,NASDAQ
 HTO,H2O America  - Common Stock,NASDAQ
+HTOEU,H2O America  - Equity Units,NASDAQ
 HTOO,Fusion Fuel Green PLC - Ordinary Shares,NASDAQ
 HTZ,"Hertz Global Holdings, Inc - Common Stock",NASDAQ
 HTZWW,"Hertz Global Holdings, Inc - Warrant",NASDAQ
@@ -4491,7 +4491,7 @@ SGA,"Saga Communications, Inc. - Class A Common Stock",NASDAQ
 SGC,"Superior Group of Companies, Inc. - Common Stock",NASDAQ
 SGHT,"Sight Sciences, Inc. - Common Stock",NASDAQ
 SGLD,Scorpio Gold Corporation - Common Stock,NASDAQ
-SGLY,Singularity Future Technology Ltd. - Common Stock,NASDAQ
+SGLY,Compower Ltd. - Common Stock,NASDAQ
 SGML,Sigma Lithium Corporation - common shares,NASDAQ
 SGMT,Sagimet Biosciences Inc. - Series A Common Stock,NASDAQ
 SGP,"SpyGlass Pharma, Inc. - Common Stock",NASDAQ
@@ -5324,7 +5324,6 @@ VTWG,Vanguard Russell 2000 Growth ETF,NASDAQ
 VTWO,Vanguard Russell 2000 ETF,NASDAQ
 VTWV,Vanguard Russell 2000 Value ETF,NASDAQ
 VUZI,Vuzix Corporation  - Common Stock,NASDAQ
-VVOS,"Vivos Therapeutics, Inc. - Common Stock",NASDAQ
 VWAV,"VisionWave Holdings, Inc. - Common Stock",NASDAQ
 VWAVW,"VisionWave Holdings, Inc. - Warrant",NASDAQ
 VWOB,Vanguard Emerging Markets Government Bond ETF,NASDAQ
@@ -5602,7 +5601,7 @@ ZUMZ,Zumiez Inc. - Common Stock,NASDAQ
 ZURA,Zura Bio Limited - Class A Ordinary shares,NASDAQ
 ZVRA,"Zevra Therapeutics, Inc.  - Common Stock",NASDAQ
 ZVZZT,NASDAQ TEST STOCK,NASDAQ
-ZWZZT,NASDAQ TEST STOCK NC,NASDAQ
+ZWZZT,NASDAQ TEST STOCK despac Test,NASDAQ
 ZXYZ.A,Nasdaq Symbology Test Common Stock,NASDAQ
 ZXZZT,NASDAQ TEST STOCK,NASDAQ
 ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,NASDAQ
@@ -5748,6 +5747,7 @@ AFIX,Allspring Broad Market Core Bond ETF,OTHER
 AFK,VanEck Africa Index ETF,OTHER
 AFL,AFLAC Incorporated Common Stock,OTHER
 AFLG,First Trust Active Factor Large Cap ETF,OTHER
+AFLR,Aligned Pathway Flourishing ETF,OTHER
 AFMC,First Trust Active Factor Mid Cap ETF,OTHER
 AFSM,First Trust Active Factor Small Cap ETF,OTHER
 AG,First Majestic Silver Corp. Ordinary Shares (Canada),OTHER
@@ -6519,7 +6519,6 @@ BOND,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund,OTHER
 BOOT,"Boot Barn Holdings, Inc. Common Stock",OTHER
 BORR,Borr Drilling Limited Common Shares,OTHER
 BOUT,CapForce IBD Breakout Opportunities ETF,OTHER
-BOW,Bowhead Specialty Holdings Inc. Common Stock,OTHER
 BOX,"Box, Inc. Class A Common Stock",OTHER
 BOXA,Alpha Architect Aggregate Bond ETF,OTHER
 BOXX,Alpha Architect 1-3 Month Box ETF,OTHER
@@ -7176,7 +7175,7 @@ CWH,"Camping World Holdings, Inc. Class A Common Stock",OTHER
 CWI,State Street SPDR MSCI ACWI ex-US ETF,OTHER
 CWK,Cushman & Wakefield Ltd. Common Shares,OTHER
 CWS,AdvisorShares Focused Equity ETF,OTHER
-CWT,California Water Service Group Common Stock,OTHER
+CWT,Watermark Utilities Common Stock,OTHER
 CWVX,Tradr 2X Long CRWV Daily ETF,OTHER
 CX,"Cemex, S.A.B. de C.V. Sponsored ADR",OTHER
 CXM,"Sprinklr, Inc. Class A Common Stock",OTHER
@@ -7521,7 +7520,6 @@ DUSB,Dimensional Ultrashort Fixed Income ETF,OTHER
 DUSL,Direxion Daily Industrials Bull 3X ETF,OTHER
 DUST,Direxion Daily Gold Miners Index Bear 2X ETF,OTHER
 DUTY,U.S. Defense ETF,OTHER
-DV,"DoubleVerify Holdings, Inc. Common Stock",OTHER
 DVA,DaVita Inc. Common Stock,OTHER
 DVDN,Kingsbarn Dividend Opportunity ETF,OTHER
 DVN,Devon Energy Corporation Common Stock,OTHER
@@ -10244,7 +10242,7 @@ NBSM,Neuberger Small-Mid Cap ETF,OTHER
 NBTR,Neuberger Total Return Bond ETF,OTHER
 NBXG,Neuberger Next Generation Connectivity Fund Inc. Common Stock,OTHER
 NC,"NACCO Industries, Inc. Common Stock",OTHER
-NCA,Nuveen California Municipal Value Fund,OTHER
+NCA,Nuveen California Municipal Income Fund Common Stock,OTHER
 NCDL,Nuveen Churchill Direct Lending Corp. Common Stock,OTHER
 NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,OTHER
 NCLO,Nuveen AA-BBB CLO ETF,OTHER
@@ -10354,7 +10352,7 @@ NNI,"Nelnet, Inc. Common Stock",OTHER
 NNN,"NNN REIT, Inc. Common Stock",OTHER
 NNOV,Innovator Growth-100 Power Buffer ETF - November,OTHER
 NNVC,"NanoViricides, Inc. Common Stock",OTHER
-NNY,Nuveen New York Municipal Value Fund Common Stock,OTHER
+NNY,Nuveen New York Municipal Income Fund Common Stock,OTHER
 NOA,North American Construction Group Ltd. Common Shares (no par),OTHER
 NOAH,Noah Holdings Limited American Depositary Shares,OTHER
 NOBL,ProShares S&P 500 Dividend Aristocrats ETF,OTHER
@@ -11866,7 +11864,6 @@ SOS,SOS Limited Class A Ordinary Shares,OTHER
 SOUL,Soulpower Acquisition Corporation Class A Ordinary Shares,OTHER
 SOUL.R,"Soulpower Acquisition Corporation Rights, each right entitling the holder to receive one-tenth (1/10) of one Class A Ordinary Share",OTHER
 SOUL.U,"Soulpower Acquisition Corporation Units, each consisting of one Class A ordinary share and one right",OTHER
-SOVF,Sovereign's Capital Flourish Fund,OTHER
 SOXL,Direxion Daily Semiconductor Bull 3X ETF,OTHER
 SOXS,Direxion Daily Semiconductor Bear 3X ETF,OTHER
 SOXY,YieldMax Target 12 Semiconductor Option Income ETF,OTHER
