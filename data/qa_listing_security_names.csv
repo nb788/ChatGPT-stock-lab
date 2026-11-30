@@ -471,7 +471,6 @@ ATGL,Alpha Technology Group Limited - Class A Ordinary Shares,NASDAQ
 ATHE,Alterity Therapeutics Limited - American Depositary Shares,NASDAQ
 ATHR,"Aether Holdings, Inc. - Common Stock",NASDAQ
 ATLC,Atlanticus Holdings Corporation - Common Stock,NASDAQ
-ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,NASDAQ
 ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",NASDAQ
 ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,NASDAQ
 ATLO,Ames National Corporation - Common Stock,NASDAQ
@@ -1008,7 +1007,6 @@ CDNA,"CareDx, Inc. - Common Stock",NASDAQ
 CDNL,Cardinal Infrastructure Group Inc. - Class A Common Stock,NASDAQ
 CDNS,"Cadence Design Systems, Inc. - Common Stock",NASDAQ
 CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares",NASDAQ
-CDROW,"Codere Online Luxembourg, S.A. - Warrants",NASDAQ
 CDT,CDT Equity Inc. - Common Stock,NASDAQ
 CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares,NASDAQ
 CDTTW,CDT Equity Inc. - Warrant,NASDAQ
@@ -1694,7 +1692,7 @@ EVOXU,Evolution Global Acquisition Corp - Units,NASDAQ
 EVOXW,Evolution Global Acquisition Corp - Warrants,NASDAQ
 EVPF,Eaton Vance Preferred Securities and Income ETF,NASDAQ
 EVRG,"Evergy, Inc. - Common Stock",NASDAQ
-EVRL,Everli Global Holdings - Class A Ordinary Shares,NASDAQ
+EVRL,Everli Global Holdings - Class A Common Stock,NASDAQ
 EVRLW,Everli Global Holdings - Warrant,NASDAQ
 EVSD,Eaton Vance Short Duration Income ETF,NASDAQ
 EVYM,Eaton Vance High Income Municipal ETF,NASDAQ
@@ -3792,7 +3790,6 @@ PBCS,Portfolio Building Block World Consumer Staples ETF,NASDAQ
 PBEU,Portfolio Building Block European Banks Index ETF,NASDAQ
 PBFS,"Pioneer Bancorp, Inc. - Common Stock",NASDAQ
 PBHC,"Pathfinder Bancorp, Inc. - Common Stock",NASDAQ
-PBK,PowerBank Corporation - Common Stock,NASDAQ
 PBLS,"Parabilis Medicines, Inc. - Common Stock",NASDAQ
 PBM,Psyence Biomedical Ltd. - Common Shares,NASDAQ
 PBMWW,Psyence Biomedical Ltd. - Warrant,NASDAQ
@@ -3954,6 +3951,7 @@ PONOR,"Pono Capital Four, Inc. - Rights",NASDAQ
 PONOU,"Pono Capital Four, Inc. - Units",NASDAQ
 PONY,Pony AI Inc. - American Depositary Shares,NASDAQ
 POOL,Pool Corporation - Common Stock,NASDAQ
+POWB,PowerBank Corporation - Common Stock,NASDAQ
 POWI,"Power Integrations, Inc. - Common Stock",NASDAQ
 POWL,"Powell Industries, Inc. - Common Stock",NASDAQ
 POWW,Outdoor Holding Company - Common Stock,NASDAQ
