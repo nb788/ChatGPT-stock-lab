@@ -159,6 +159,7 @@ AGCC,Agencia Comercial Spirits Ltd - Class A Ordinary Share,NASDAQ
 AGEM,abrdn Emerging Markets Dividend Active ETF,NASDAQ
 AGEN,Agenus Inc. - Common Stock,NASDAQ
 AGGA,EA Astoria Beacon Dynamic Core US Fixed Income ETF,NASDAQ
+AGII,REX AI Growth & Income ETF,NASDAQ
 AGIO,"Agios Pharmaceuticals, Inc. - Common Stock",NASDAQ
 AGIX,KraneShares Public-Private AI & Technology ETF,NASDAQ
 AGLT,"Agility Robotics, Inc. - Ordinary Shares",NASDAQ
@@ -177,6 +178,7 @@ AGNG,Global X Aging Population ETF,NASDAQ
 AGNT,"AGNT, Inc. - Common Stock",NASDAQ
 AGPU,Axe Compute Inc. - Common Stock,NASDAQ
 AGRZ,Agroz Inc. - Class A Ordinary Shares,NASDAQ
+AGXI,"Ace Green Holdings, Inc. - Common stock",NASDAQ
 AGYS,"Agilysys, Inc. - Common Stock",NASDAQ
 AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,NASDAQ
 AHCO,AdaptHealth Corp.  - Common Stock,NASDAQ
@@ -903,7 +905,6 @@ BZ,KANZHUN LIMITED - American Depository Shares,NASDAQ
 BZAI,"Blaize Holdings, Inc. - Common Stock",NASDAQ
 BZAIW,"Blaize Holdings, Inc. - Warrant",NASDAQ
 BZFD,"BuzzFeed, Inc. - Class A Common Stock",NASDAQ
-BZFDW,"BuzzFeed, Inc. - Warrant",NASDAQ
 BZUN,Baozun Inc. - American Depositary Shares,NASDAQ
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",NASDAQ
 CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ
@@ -1049,6 +1050,7 @@ CGCFU,Cartesian Growth Corporation IV - Units,NASDAQ
 CGCFW,Cartesian Growth Corporation IV - Warrants,NASDAQ
 CGEM,"Cullinan Therapeutics, Inc. - Common Stock",NASDAQ
 CGEN,Compugen Ltd. - Ordinary Shares,NASDAQ
+CGII,REX Crypto Growth & Income ETF,NASDAQ
 CGNT,Cognyte Software Ltd. - Ordinary Shares,NASDAQ
 CGNX,Cognex Corporation - Common Stock,NASDAQ
 CGO,Calamos Global Total Return Fund - Closed End Fund,NASDAQ
@@ -1107,7 +1109,6 @@ CIGL,Concorde International Group Ltd - Class A Ordinary Shares,NASDAQ
 CIIT,"Tianci International, Inc. - Common Stock",NASDAQ
 CINF,Cincinnati Financial Corporation - Common Stock,NASDAQ
 CING,Cingulate Inc. - Common Stock,NASDAQ
-CINGW,Cingulate Inc. - Warrants,NASDAQ
 CIRC,"Circle8 Group, Inc. - Common Stock",NASDAQ
 CISO,"CISO Global, Inc. - Common Stock",NASDAQ
 CISS,C3is Inc. - Common Stock,NASDAQ
@@ -1586,6 +1587,8 @@ ELOG,Eastern International Ltd. - Ordinary Shares,NASDAQ
 ELOL,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,NASDAQ
 ELOX,"Eloxx Pharmaceuticals, Inc. - Common Stock",NASDAQ
 ELPW,Elong Power Holding Limited - Class A Ordinary Shares,NASDAQ
+ELRY,"Elroy Air, Inc. - Common Stock",NASDAQ
+ELRYW,"Elroy Air, Inc. - Warrant",NASDAQ
 ELTK,Eltek Ltd. - Ordinary Shares,NASDAQ
 ELTX,"Elicio Therapeutics, Inc. - Common Stock",NASDAQ
 ELUT,"Elutia, Inc. - Class A Common Stock",NASDAQ
@@ -1838,6 +1841,7 @@ FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",NASDAQ
 FIGX,FIGX Capital Acquisition Corp. - Class A ordinary share,NASDAQ
 FIGXU,FIGX Capital Acquisition Corp. - Units,NASDAQ
 FIGXW,FIGX Capital Acquisition Corp. - one-half of one redeemable warrant.,NASDAQ
+FII,REX FANG & Innovation Growth & Income ETF,NASDAQ
 FIMU,Fidelity Intermediate Municipal Income ETF,NASDAQ
 FINW,FinWise Bancorp - Common Stock,NASDAQ
 FINX,Global X FinTech ETF,NASDAQ
@@ -2617,9 +2621,6 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ
 IPW,iPower Inc. - Common Stock,NASDAQ
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ
 IPX,IperionX Limited - American Depositary Share,NASDAQ
-IPXG,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,NASDAQ
-IPXGU,Inection Point Acquisition Corp. VII  - Unit,NASDAQ
-IPXGW,Inection Point Acquisition Corp. VII  - Warrant,NASDAQ
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQGR,Astoria International Quality Growth Kings ETF,NASDAQ
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
@@ -3385,6 +3386,7 @@ NCT,Intercont (Cayman) Limited - Class A Ordinary shares,NASDAQ
 NCTY,The9 Limited - American Depository Shares,NASDAQ
 NDAA,Ned Davis Research 360 Dynamic Allocation ETF,NASDAQ
 NDAQ,"Nasdaq, Inc. - Common Stock",NASDAQ
+NDII,REX Nasdaq-100 Growth & Income ETF,NASDAQ
 NDLS,Noodles & Company - Class A Common Stock,NASDAQ
 NDRA,ENDRA Life Sciences Inc. - Common Stock,NASDAQ
 NDSN,Nordson Corporation - Common Stock,NASDAQ
@@ -3443,6 +3445,7 @@ NKLR,Terra Innovatum Global N.V. - Ordinary shares,NASDAQ
 NKSH,"National Bankshares, Inc. - Common Stock",NASDAQ
 NKTR,Nektar Therapeutics - Common Stock,NASDAQ
 NKTX,"Nkarta, Inc. - Common Stock",NASDAQ
+NLST,"Netlist, Inc. - Common Stock",NASDAQ
 NMAD,"Nomad Power Solutions, Inc. - Common Stock",NASDAQ
 NMFC,New Mountain Finance Corporation - Common Stock,NASDAQ
 NMFCZ,New Mountain Finance Corporation - 8.250% Notes due 2028,NASDAQ
@@ -3878,7 +3881,6 @@ PICS,PicS N.V. - Class A Common Shares,NASDAQ
 PID,Invesco International Dividend Achievers ETF,NASDAQ
 PIE,Invesco Dorsey Wright Emerging Markets Momentum ETF,NASDAQ
 PIII,P3 Health Partners Inc. - Class A Common Stock,NASDAQ
-PIIIW,P3 Health Partners Inc. - Warrant,NASDAQ
 PIO,Invesco Global Water ETF,NASDAQ
 PIVT,VanEck Pivotal Trends ETF,NASDAQ
 PIZ,Invesco Dorsey Wright Developed Markets Momentum ETF,NASDAQ
@@ -4159,6 +4161,7 @@ QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,NASDAQ
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,NASDAQ
 RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
+RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
 RADD,AB US Research Advanced ETF,NASDAQ
 RADX,Radiopharm Theranostics Limited - American Depositary Shares,NASDAQ
 RAIL,"Freightcar America, Inc. - Common Stock",NASDAQ
@@ -4551,7 +4554,6 @@ SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ
 SLDPW,"Solid Power, Inc. - Warrant",NASDAQ
-SLE,"Super League Enterprise, Inc. - Common Stock",NASDAQ
 SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,NASDAQ
 SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ
 SLM,SLM Corporation - Common Stock,NASDAQ
@@ -4740,6 +4742,7 @@ SUMAR,SUMA Acquisition Corporation - Rights,NASDAQ
 SUMAU,SUMA Acquisition Corporation - Units,NASDAQ
 SUNE,"SUNation Energy, Inc. - Common Stock",NASDAQ
 SUNS,"Sunrise Realty Trust, Inc. - Common Stock",NASDAQ
+SUPA,"Superplanet, Inc. - Common Stock",NASDAQ
 SUPN,"Supernus, Inc. - Common Stock",NASDAQ
 SUPP,TCW Transform Supply Chain ETF,NASDAQ
 SUPX,SuperX AI Technology Limited - Ordinary Shares,NASDAQ
@@ -4853,7 +4856,6 @@ TDWDR,Tailwind 2.0 Acquisition Corp. - Rights,NASDAQ
 TDWDU,Tailwind 2.0 Acquisition Corp. - Unit,NASDAQ
 TEAD,Teads Holding Co. - Common Stock,NASDAQ
 TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ
-TECH,Bio-Techne Corp - Common Stock,NASDAQ
 TECX,"Tectonic Therapeutic, Inc. - Common Stock",NASDAQ
 TECY,GraniteShares YieldBOOST Technology ETF,NASDAQ
 TEKX,State Street Galaxy Transformative Tech Accelerators ETF,NASDAQ
@@ -5708,6 +5710,7 @@ ADPV,Adaptiv Select ETF,OTHER
 ADT,ADT Inc. Common Stock,OTHER
 ADVE,Matthews Asia Dividend Active ETF,OTHER
 ADX,Adams Diversified Equity Fund Inc.,OTHER
+AECO,Wedbush Analog Economy ETF,OTHER
 AEE,Ameren Corporation Common Stock,OTHER
 AEF,"abrdn Emerging Markets ex-China Fund, Inc. Common Stock",OTHER
 AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,OTHER
@@ -6476,7 +6479,7 @@ BMO,Bank Of Montreal Common Stock,OTHER
 BMSI,BNY Mellon Muti-Sector Income ETF,OTHER
 BMVP,Invesco Bloomberg MVP Multi-factor ETF,OTHER
 BMY,Bristol-Myers Squibb Company Common Stock,OTHER
-BN,Brookfield Corporation Class A Limited Voting Shares,OTHER
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,OTHER
 BNAV,Amplify Fairlead Tactical Bitcoin ETF,OTHER
 BNDC,Northern Trust Core Bond ETF,OTHER
 BNDD,Quadratic Deflation ETF,OTHER
@@ -6494,7 +6497,6 @@ BNMC,Corgi BMNR 2x Daily ETF,OTHER
 BNO,"United States Brent Oil Fund, LP ETV",OTHER
 BNOV,Innovator U.S. Equity Buffer ETF - November,OTHER
 BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,OTHER
-BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,OTHER
 BNY,The Bank of New York Mellon Corporation Common Stock,OTHER
 BNY$K,"The Bank Of New York Mellon Corporation  Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock",OTHER
 BOAT,SonicShares Global Shipping ETF,OTHER
@@ -7016,6 +7018,7 @@ CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,OTHER
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,OTHER
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,OTHER
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,OTHER
+CPQI,Counterpoint Quantitative International Equity ETF,OTHER
 CPQL,Counterpoint Quantitative Large Equity ETF,OTHER
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,OTHER
 CPRI,Capri Holdings Limited Ordinary Shares,OTHER
@@ -7244,6 +7247,7 @@ DDL,Dingdong (Cayman) Limited American Depositary Shares (each two representing 
 DDLS,WisdomTree Dynamic International SmallCap Equity Fund,OTHER
 DDM,ProShares Ultra Dow30,OTHER
 DDNQ,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,OTHER
+DDRX,Themes Memory ETF,OTHER
 DDS,"Dillard's, Inc. Common Stock",OTHER
 DDSQ,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly,OTHER
 DDT,Dillard's Capital Trust I,OTHER
@@ -7951,6 +7955,7 @@ FBY,YieldMax META Option Income Strategy ETF,OTHER
 FC,Franklin Covey Company Common Stock,OTHER
 FCBD,Frontier Asset Core Bond ETF,OTHER
 FCBM,"First Carolina Financial Services, Inc. Common Stock",OTHER
+FCEX,Tradr 2X Long FCEL Daily ETF,OTHER
 FCF,First Commonwealth Financial Corporation Common Stock,OTHER
 FCFY,First Trust S&P 500 Diversified Free Cash Flow ETF,OTHER
 FCG,First Trust Natural Gas ETF,OTHER
@@ -9342,6 +9347,7 @@ JHS,John Hancock Income Securities Trust Common Stock,OTHER
 JHSC,John Hancock Multifactor Small Cap ETF,OTHER
 JHX,James Hardie Industries plc. Ordinary Shares,OTHER
 JIDE,JPMorgan International Dynamic ETF,OTHER
+JIDG,John Hancock International Dynamic Growth Select ETF,OTHER
 JIG,JPMorgan International Growth ETF,OTHER
 JIII,Janus Henderson Income ETF,OTHER
 JILL,"J. Jill, Inc. Common Stock",OTHER
@@ -9884,6 +9890,7 @@ MEI,"Methode Electronics, Inc. Common Stock",OTHER
 MEIB,Direxion META Defined Income Boost ETF,OTHER
 MEM,Matthews Emerging Markets Equity Active ETF,OTHER
 MEME,Roundhill Meme Stock ETF,OTHER
+MEMT,Tradr Triple Threat 2X Long Memory Daily ETF,OTHER
 MEMX,Matthews Emerging Markets ex China Active ETF,OTHER
 MER$K,"Bank of America Corporation Income Capital Obligation Notes initially due December 15, 2066",OTHER
 MET,"MetLife, Inc. Common Stock",OTHER
@@ -9995,6 +10002,7 @@ MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,OTHER
 MLPX,Global X MLP & Energy Infrastructure ETF,OTHER
 MLR,"Miller Industries, Inc. Common Stock",OTHER
 MLRG,iShares MSCI USA ETF,OTHER
+MLRX,iShares MSCI USA Select Screened ETF,OTHER
 MLSS,"Milestone Scientific, Inc. Common Stock",OTHER
 MMA,Mixed Martial Arts Group Limited Ordinary Shares,OTHER
 MMAR,Pacer Swan SOS Moderate March ETF,OTHER
@@ -10069,6 +10077,7 @@ MRP,"Millrose Properties, Inc. Class A Common Stock",OTHER
 MRSH,Marsh Common Stock,OTHER
 MRSK,Toews Agility Shares Managed Risk ETF,OTHER
 MRT,"Marti Technologies, Inc. Class A Ordinary Shares",OTHER
+MRVQ,Tradr 2X Short MRVL Daily ETF,OTHER
 MRVX,Corgi MRVL 2x Daily ETF,OTHER
 MS,Morgan Stanley Common Stock,OTHER
 MS$A,Morgan Stanley Dep Shs repstg 1/1000 Pfd Ser A,OTHER
@@ -10288,6 +10297,7 @@ NFLW,Roundhill NFLX WeeklyPay ETF,OTHER
 NFLY,YieldMax NFLX Option Income Strategy ETF,OTHER
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,OTHER
 NFX,Corgi NFLX 2x Daily ETF,OTHER
+NG,NovaGold Corp Voting Common Stock,OTHER
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",OTHER
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,OTHER
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,OTHER
@@ -10453,7 +10463,7 @@ NVDW,Roundhill NVDA WeeklyPay ETF,OTHER
 NVDX,T-Rex 2X Long NVIDIA Daily Target ETF,OTHER
 NVDY,YieldMax NVDA Option Income Strategy ETF,OTHER
 NVG,Nuveen AMT-Free Municipal Credit Income Fund ,OTHER
-NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),OTHER
+NVGS,Navigator Gas plc Ordinary Shares,OTHER
 NVIB,Direxion NVDA Defined Income Boost ETF,OTHER
 NVII,REX NVDA Growth & Income ETF,OTHER
 NVIR,Horizon Kinetics Energy and Remediation ETF,OTHER
@@ -10500,6 +10510,7 @@ OAIM,OneAscent International Equity ETF,OTHER
 OAIW,OpenAI Lab Ecosystem ETF,OTHER
 OAK$A,"Brookfield Oaktree Holdings, LLC 6.625% Series A Preferred Units",OTHER
 OAK$B,"Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",OTHER
+OAKB,Oakmark Bond Fund: ETF Class Shares,OTHER
 OAKG,Oakmark Global Large Cap ETF,OTHER
 OAKI,Oakmark International Large Cap ETF,OTHER
 OAKL,Oakmark U.S. Concentrated ETF,OTHER
@@ -10600,6 +10611,7 @@ OPP$B,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 4.75% Series B Cum
 OPP$C,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. 6.00% Series C Term Preferred Stock (Liquidation Preference $10.00 per share)",OTHER
 OPPE,WisdomTree European Opportunities Fund,OTHER
 OPPG,WisdomTree GeoAlpha Opportunities Fund,OTHER
+OPTC,Themes Optical ETF,OTHER
 OPTO,Tuttle Capital Photonics Income Blast ETF,OTHER
 OPTT,"Ocean Power Technologies, Inc. Common Stock",OTHER
 OPTU,"Optimum Communications, Inc. Class A common stock",OTHER
@@ -10711,6 +10723,7 @@ PBP,Invesco S&P 500 BuyWrite ETF,OTHER
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,OTHER
 PBR.A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,OTHER
 PBSE,PGIM S&P 500 Buffer 20 ETF - September,OTHER
+PBT,"PBT Land and Minerals, Inc. Class A Common Stock",OTHER
 PBTP,Invesco 0-5 Yr US TIPS ETF,OTHER
 PBUS,Invesco MSCI USA ETF,OTHER
 PBW,Invesco WilderHill Clean Energy ETF,OTHER
@@ -11171,6 +11184,7 @@ QTWO,"Q2 Holdings, Inc. Common Stock",OTHER
 QUA,Corgi QBTS 2x Daily ETF,OTHER
 QUAD,"Quad Graphics, Inc Class A Common Stock",OTHER
 QUAL,iShares MSCI USA Quality Factor ETF,OTHER
+QUAT,Tradr Triple Threat 2X Long Quantum Daily ETF,OTHER
 QUBX,Tradr 2X Long QUBT Daily ETF,OTHER
 QUIZ,Zacks Quality International ETF,OTHER
 QUS,State Street SPDR MSCI USA StrategicFactors ETF,OTHER
@@ -11864,6 +11878,7 @@ SOXY,YieldMax Target 12 Semiconductor Option Income ETF,OTHER
 SOYB,Teucrium Soybean Fund ETV,OTHER
 SPAB,State Street SPDR Portfolio Aggregate Bond Index ETF,OTHER
 SPAL,GraniteShares 2x Long SpaceX Daily ETF,OTHER
+SPAT,Tradr Triple Threat 2X Long Space Daily ETF,OTHER
 SPAX,T-REX 2X Long SPCX Daily Target ETF,OTHER
 SPB,"Spectrum Brands Holdings, Inc. Common Stock",OTHER
 SPBO,State Street SPDR Portfolio Corporate Bond Index ETF,OTHER
@@ -12742,6 +12757,7 @@ VKI,Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Inte
 VKQ,Invesco Municipal Trust Common Stock,OTHER
 VLN,Valens Semiconductor Ltd. Ordinary Shares,OTHER
 VLO,Valero Energy Corporation Common Stock,OTHER
+VLOX,Tradr 2X Long VLO Daily ETF,OTHER
 VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",OTHER
 VLT,Invesco High Income Trust II,OTHER
 VLTO,Veralto Corp Common Stock ,OTHER
@@ -13167,6 +13183,7 @@ XUDV,Franklin U.S. Dividend Booster Index ETF,OTHER
 XUSP,Innovator Uncapped Accelerated U.S. Equity ETF,OTHER
 XV,Simplify Target 15 Distribution ETF,OTHER
 XVAD,FT Vest AMD & Target Income ETF,OTHER
+XVAI,FT Vest ANT & Target Income ETF,OTHER
 XVAP,FT Vest AAPL & Target Income ETF,OTHER
 XVAZ,FT Vest AMZN & Target Income ETF,OTHER
 XVGL,FT Vest GOOG & Target Income ETF,OTHER
