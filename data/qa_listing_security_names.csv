@@ -982,7 +982,6 @@ CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,NASDAQ
 CCFE,Concourse Capital Focused Equity ETF,NASDAQ
 CCG,Cheche Group Inc. - Class A Ordinary Shares,NASDAQ
 CCGWW,Cheche Group Inc. - Warrant,NASDAQ
-CCHH,CCH Holdings Ltd - Class A Ordinary Shares,NASDAQ
 CCHP,Global X China Semiconductor ETF,NASDAQ
 CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 CCIIU,Cohen Circle Acquisition Corp. II - Unit,NASDAQ
@@ -1215,7 +1214,6 @@ CPAG,F/m Compoundr U.S. Aggregate Bond ETF,NASDAQ
 CPB,The Campbell's Company - Common Stock,NASDAQ
 CPBI,"Central Plains Bancshares, Inc. - Common Stock",NASDAQ
 CPHC,Canterbury Park Holding Corporation - Common Stock,NASDAQ
-CPHY,F/m Compoundr High Yield Bond ETF,NASDAQ
 CPIX,Cumberland Pharmaceuticals Inc. - Common Stock,NASDAQ
 CPLS,AB Core Plus Bond ETF,NASDAQ
 CPOP,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",NASDAQ
@@ -1569,7 +1567,7 @@ EGHAR,EGH Acquisition Corp. - rights,NASDAQ
 EGHAU,EGH Acquisition Corp. - Unit,NASDAQ
 EGHT,8x8 Inc - Common stock,NASDAQ
 EH,EHang Holdings Limited - ADS,NASDAQ
-EHGO,Eshallgo Inc. - Class A Ordinary Shares,NASDAQ
+EHGO,Eshallgo International Inc - Class A Ordinary Shares,NASDAQ
 EHLD,Euroholdings Ltd. - Common Stock,NASDAQ
 EHLS,Even Herd Long Short ETF,NASDAQ
 EHTH,"eHealth, Inc. - Common Stock",NASDAQ
@@ -1749,6 +1747,7 @@ FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ
 FBL,GraniteShares 2x Long META Daily ETF,NASDAQ
 FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ
 FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ
+FBLLU,Football Manager SPAC Inc. - Units,NASDAQ
 FBNC,First Bancorp - Common Stock,NASDAQ
 FBOT,Fidelity Disruptive Automation ETF,NASDAQ
 FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",NASDAQ
@@ -1793,6 +1792,7 @@ FDT,First Trust Developed Markets Ex-US AlphaDEX Fund,NASDAQ
 FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,NASDAQ
 FDTX,Fidelity Disruptive Technology ETF,NASDAQ
 FDUS,Fidus Investment Corporation - Closed End Fund,NASDAQ
+FDVS,Foodverse Holding Limited - Class A Ordinary Shares,NASDAQ
 FEAM,"5E Advanced Materials, Inc. - Common Stock",NASDAQ
 FEBO,Fenbo Holdings Limited - Class A Ordinary Shares,NASDAQ
 FEIM,"Frequency Electronics, Inc. - Common Stock",NASDAQ
@@ -3735,7 +3735,6 @@ OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,NASDAQ
 OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",NASDAQ
 OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,NASDAQ
 OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",NASDAQ
-OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,NASDAQ
 OXSQ,Oxford Square Capital Corp. - Closed End Fund,NASDAQ
 OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,NASDAQ
 OXSQH,Oxford Square Capital Corp. - 7.75% Notes due 2030,NASDAQ
@@ -3850,6 +3849,7 @@ PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,NASDAQ
 PFAI,Pinnacle Food Group Limited - Class A Common Shares,NASDAQ
 PFBC,Preferred Bank - Common Stock,NASDAQ
 PFDE,Pathfinder Disciplined US Equity ETF,NASDAQ
+PFDM,Pathfinder Disciplined Midcap Equity ETF,NASDAQ
 PFF,iShares Preferred and Income Securities ETF,NASDAQ
 PFG,Principal Financial Group Inc - Common Stock,NASDAQ
 PFI,Invesco Dorsey Wright Financial Momentum ETF,NASDAQ
@@ -5489,6 +5489,7 @@ XP,XP Inc. - Class A Common Stock,NASDAQ
 XPEG,Leverage Shares 2X Long XPEV Daily ETF,NASDAQ
 XPEL,"XPEL, Inc. - Common Stock",NASDAQ
 XPON,"Expion Energy, Inc. - Common Stock",NASDAQ
+XPU,KICK CPU Index ETF,NASDAQ
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,NASDAQ
 XRAY,DENTSPLY SIRONA Inc. - Common Stock,NASDAQ
 XRPC,Canary XRP ETF,NASDAQ
@@ -6213,7 +6214,6 @@ BAY,Corgi Bay Area Based ETF,OTHER
 BB,BlackBerry Limited Common Stock,OTHER
 BBAG,JPMorgan BetaBuilders U.S. Aggregate Bond ETF,OTHER
 BBAI,"BigBear.ai, Inc. Common Stock",OTHER
-BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",OTHER
 BBAR,Banco BBVA Argentina S.A. ADS,OTHER
 BBAX,JPMorgan BetaBuilders Developed Asia Pacific-ex Japan ETF,OTHER
 BBBB,Corgi FTSE BBB Rated Corporate Bond ETF,OTHER
@@ -7013,6 +7013,7 @@ CPHI,"China Pharma Holdings, Inc. Common Stock",OTHER
 CPII,American Beacon Ionic Inflation Protection ETF,OTHER
 CPK,Chesapeake Utilities Corporation Common Stock,OTHER
 CPLB,NYLIM MacKay Core Plus Bond ETF,OTHER
+CPMN,WisdomTree Efficient Copper Plus Copper Miners Fund,OTHER
 CPNG,"Coupang, Inc. Class A Common Stock",OTHER
 CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,OTHER
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,OTHER
@@ -8565,8 +8566,6 @@ GPGI,"GPGI, Inc. Class A Common Stock",OTHER
 GPI,"Group 1 Automotive, Inc. Common Stock",OTHER
 GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",OTHER
 GPK,Graphic Packaging Holding Company,OTHER
-GPMT,Granite Point Mortgage Trust Inc. Common Stock,OTHER
-GPMT$A,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,OTHER
 GPN,Global Payments Inc. Common Stock,OTHER
 GPOR,Gulfport Energy Corporation Common Shares,OTHER
 GPRK,Geopark Ltd Common Shares,OTHER
@@ -8890,6 +8889,7 @@ HYSD,Columbia Short Duration High Yield ETF,OTHER
 HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",OTHER
 HYTI,FT Vest High Yield & Target Income ETF,OTHER
 HYTR,Counterpoint High Yield Trend ETF,OTHER
+HYUG,Leverage Shares Hyundai Group ETF,OTHER
 HYUP,Xtrackers High Beta High Yield Bond ETF,OTHER
 HZN,Bright Horizon Energy Corporation Common Stock,OTHER
 IACL,GraniteShares US 100 Autocallable Income ETF,OTHER
@@ -9463,9 +9463,6 @@ KBH,KB Home Common Stock,OTHER
 KBR,"KBR, Inc. Common Stock",OTHER
 KBTY,Guinness Atkinson K-Beauty ETF,OTHER
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,OTHER
-KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",OTHER
-KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",OTHER
-KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",OTHER
 KCCA,KraneShares California Carbon Allowance Strategy ETF,OTHER
 KCE,State Street SPDR S&P Capital Markets ETF,OTHER
 KCHP,KICK Korea Semiconductor Index ETF,OTHER
@@ -10417,6 +10414,8 @@ NTEST,NYSE Tick Pilot Test Sym-Control,OTHER
 NTEST.A,NYSE Tick Pilot Test Sym-G1,OTHER
 NTEST.B,NYSE Tick Pilot Test Sym-G2,OTHER
 NTEST.C,Tick Pilot Test C Common Stock,OTHER
+NTH,"Nth Cycle Holdings, Inc. Common Stock",OTHER
+NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",OTHER
 NTIP,"Network-1 Technologies, Inc. Common Stock",OTHER
 NTR,Nutrien Ltd. Common Shares,OTHER
 NTRL,First Trust Equity Market Neutral ETF,OTHER
@@ -11503,6 +11502,7 @@ SAMO,Samos Energy Acquisition Corporation Class A Ordinary Shares,OTHER
 SAMO.U,"Samos Energy Acquisition Corporation Units, each consisting of one Class A Ordinary Share and one-half of one Warrant",OTHER
 SAMO.W,"Samos Energy Acquisition Corporation Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",OTHER
 SAMT,Strategas Macro Thematic Opportunities ETF,OTHER
+SAMU,Leverage Shares Samsung Group ETF,OTHER
 SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",OTHER
 SAP,SAP  SE ADS,OTHER
 SAPH,SAP SE ADRhedged,OTHER
@@ -11717,7 +11717,6 @@ SIMX,Corgi SIMO 2x Daily ETF,OTHER
 SIND,Sinda Ltd. Common Stock,OTHER
 SIO,Touchstone Strategic Income ETF,OTHER
 SIOO,VistaShares Target 15 S&P 100 Distribution ETF,OTHER
-SITC,SITE Centers Corp. Common Stock,OTHER
 SITE,"SiteOne Landscape Supply, Inc. Common Stock",OTHER
 SITX,Tradr 2X Long SITM Daily ETF,OTHER
 SIVR,abrdn Physical Silver Shares ETF,OTHER
@@ -11740,6 +11739,7 @@ SJT,San Juan Basin Royalty Trust Common Stock,OTHER
 SK,Corgi SK hynix 2x Daily ETF,OTHER
 SKE,Skeena Resources Limited Common Shares,OTHER
 SKF,ProShares UltraShort Financials,OTHER
+SKHH,Leverage Shares SK Group ETF,OTHER
 SKHL,Direxion Daily SK Hynix Bull 2X ETF,OTHER
 SKHQ,Leverage Shares 2X Short Sk Hynix Daily ETF,OTHER
 SKHU,ProShares Ultra SK hynix,OTHER
@@ -12233,7 +12233,6 @@ THLV,THOR Equal Weight Low Volatility ETF,OTHER
 THM,"International Tower Hill Mines, Ltd. Ordinary Shares (Canada)",OTHER
 THMR,THOR AdaptiveRisk Dynamic ETF,OTHER
 THNQ,ROBO Global Artificial Intelligence ETF,OTHER
-THNR,Amplify Weight Loss Drug & Treatment ETF,OTHER
 THO,"Thor Industries, Inc. Common Stock",OTHER
 THOR,Thornburg Premium Income Builder ETF,OTHER
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,OTHER
@@ -12512,7 +12511,6 @@ UCON,First Trust Smith Unconstrained Bond ETF,OTHER
 UCOP,ProShares Ultra Copper K-1 Free ETF,OTHER
 UCTX,Corgi UCTT 2x Daily ETF,OTHER
 UDEC,Innovator U.S. Equity Ultra Buffer ETF - December,OTHER
-UDI,USCF Dividend Income Fund,OTHER
 UDIV,Franklin U.S. Core Dividend Tilt Index ETF,OTHER
 UDN,Invesco DB USD Index Bearish ETF,OTHER
 UDOW,ProShares UltraPro Dow30,OTHER
