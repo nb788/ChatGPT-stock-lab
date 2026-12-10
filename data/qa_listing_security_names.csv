@@ -441,9 +441,6 @@ ASML,ASML Holding N.V. - New York Registry Shares,NASDAQ
 ASMU,Direxion Daily ASML Bull 2X ETF,NASDAQ
 ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ
 ASO,"Academy Sports and Outdoors, Inc. - Common Stock",NASDAQ
-ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,NASDAQ
-ASPCR,A SPAC III Acquisition Corp. - Right,NASDAQ
-ASPCU,A SPAC III Acquisition Corp. - Unit,NASDAQ
 ASPE,"Aspen Neuroscience, Inc. - Common Stock",NASDAQ
 ASPI,ASP Isotopes Inc. - Common Stock,NASDAQ
 ASPS,Altisource Portfolio Solutions S.A. - Common Stock,NASDAQ
@@ -654,6 +651,8 @@ BGMS,"Bio Green Med Solution, Inc. - Common Stock",NASDAQ
 BGRN,iShares USD Green Bond ETF,NASDAQ
 BGRO,iShares Large Cap Growth Active ETF,NASDAQ
 BGUS,Baillie Gifford U.S. Equity Growth ETF,NASDAQ
+BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,NASDAQ
+BHAIR,BHAV Acquisition Corp II - Rights,NASDAQ
 BHAIU,BHAV Acquisition Corp II - Units,NASDAQ
 BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,NASDAQ
 BHAVR,BHAV Acquisition Corp - Rights,NASDAQ
@@ -710,7 +709,7 @@ BLKB,"Blackbaud, Inc. - Common Stock",NASDAQ
 BLLN,"BillionToOne, Inc. - Class A common stock",NASDAQ
 BLMN,"Bloomin' Brands, Inc. - Common Stock",NASDAQ
 BLNE,"Beeline Holdings, Inc. - Common Stock",NASDAQ
-BLNK,Blink Charging Co. - Common Stock,NASDAQ
+BLNK,Blink Energy Co. - Common Stock,NASDAQ
 BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,NASDAQ
 BLRKU,Bluerock Acquisition Corp. - Units,NASDAQ
 BLRKW,Bluerock Acquisition Corp. - Warrants,NASDAQ
@@ -911,6 +910,7 @@ CADL,"Candel Therapeutics, Inc. - Common Stock",NASDAQ
 CAE,CAE Inc - Common Shares,NASDAQ
 CAES,"Cantor Equity Partners VII, Inc. - Class A Ordinary Shares",NASDAQ
 CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,NASDAQ
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,NASDAQ
 CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ
 CAII,Collective Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 CAIIU,Collective Acquisition Corp. II - Units,NASDAQ
@@ -983,6 +983,7 @@ CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,NASDAQ
 CCIIU,Cohen Circle Acquisition Corp. II - Unit,NASDAQ
 CCIIW,Cohen Circle Acquisition Corp. II - Warrant,NASDAQ
 CCLD,"CareCloud, Inc. - Common Stock",NASDAQ
+CCLO,Carbon Collective Long Horizon Core Equity ETF,NASDAQ
 CCML,Roundhill MLCC & Electronic Components ETF,NASDAQ
 CCNE,CNB Financial Corporation - Common Stock,NASDAQ
 CCNEP,"CNB Financial Corporation - Depositary shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed- Rate Non-Cumulative Perpetual Preferred Stock",NASDAQ
@@ -2684,7 +2685,6 @@ JAGX,"Jaguar Health, Inc. - Common Stock",NASDAQ
 JAKK,"JAKKS Pacific, Inc. - Common Stock",NASDAQ
 JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ
 JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ
-JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ
 JBIO,"Jade Biosciences, Inc. - Common Stock",NASDAQ
@@ -2836,7 +2836,6 @@ KYMR,"Kymera Therapeutics, Inc. - Common Stock",NASDAQ
 KYNB,"Kyntra Bio, Inc. - Common Stock",NASDAQ
 KYTX,"Kyverna Therapeutics, Inc. - Common Stock",NASDAQ
 KZIA,Kazia Therapeutics Limited - American Depositary Shares,NASDAQ
-LAB,Standard BioTools Inc. - Common Stock,NASDAQ
 LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,NASDAQ
 LAES,SEALSQ Corp - Ordinary Shares,NASDAQ
 LAFA,LaFayette Acquisition Corp. - Ordinary Share,NASDAQ
@@ -4916,6 +4915,7 @@ TLSA,Tiziana Life Sciences Ltd - Common Shares,NASDAQ
 TLSI,"TriSalus Life Sciences, Inc. - Common Stock",NASDAQ
 TLSIW,"TriSalus Life Sciences, Inc. - Warrant",NASDAQ
 TLT,iShares 20+ Year Treasury Bond ETF,NASDAQ
+TLWR,Talawar Tx Inc. - Common stock,NASDAQ
 TLX,Telix Pharmaceuticals Limited - American Depositary Shares,NASDAQ
 TMB,Thornburg Multi Sector Bond ETF,NASDAQ
 TMC,TMC the metals company Inc. - Common Stock,NASDAQ
@@ -4973,6 +4973,7 @@ TRGSU,TRG Latin America Acquisitions Corp. - Units,NASDAQ
 TRI,Thomson Reuters Corp - Common Shares,NASDAQ
 TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ
 TRIP,"TripAdvisor, Inc. - Common Stock",NASDAQ
+TRLN,"Treeline Biosciences, Inc.  - Common Stock",NASDAQ
 TRMB,Trimble Inc. - Common Stock,NASDAQ
 TRMD,TORM plc - Class A Common Stock,NASDAQ
 TRMK,Trustmark Corporation - Common Stock,NASDAQ
@@ -8440,6 +8441,7 @@ GHYG,iShares US & Intl High Yield Corp Bond ETF,OTHER
 GIAX,Nicholas Global Equity and Income ETF,OTHER
 GIB,CGI Inc. Common Stock,OTHER
 GIC,Global Industrial Company Common Stock,OTHER
+GICP,Guggenheim Core Plus Bond ETF,OTHER
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,OTHER
 GIGL,Goldman Sachs Corporate Bond ETF,OTHER
 GII,State Street SPDR S&P Global Infrastructure ETF,OTHER
