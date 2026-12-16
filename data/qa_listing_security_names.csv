@@ -2929,6 +2929,7 @@ LINE,"Lineage, Inc. - Common Stock",NASDAQ
 LINK,"Interlink Electronics, Inc. - Common Stock",NASDAQ
 LINT,Direxion Daily INTC Bull 2X ETF,NASDAQ
 LIQT,"LiqTech International, Inc. - Common Stock",NASDAQ
+LIS,LIS Technologies Inc. - Common Stock,NASDAQ
 LITE,Lumentum Holdings Inc. - Common Stock,NASDAQ
 LITP,Sprott Lithium Miners ETF,NASDAQ
 LITS,"Lite Strategy, Inc. - Common Stock",NASDAQ
@@ -5603,6 +5604,7 @@ AAC,Ares Acquisition Corporation III Class A Ordinary Shares,OTHER
 AAC.U,"Ares Acquisition Corporation III Units, each consisting of one Class A ordinary share and one-tenth of one redeemable warrant",OTHER
 AAC.W,"Ares Acquisition Corporation III Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",OTHER
 AADX,"Applied Aerospace & Defense, Inc. Common Stock",OTHER
+AAIB,Direxion AAPL Defined Income Boost ETF,OTHER
 AAMI,Acadian Asset Management Inc. Common Stock,OTHER
 AAOG,Leverage Shares 2X Long AAOI Daily ETF,OTHER
 AAOX,Tradr 2X Long AAOI Daily ETF,OTHER
@@ -5864,6 +5866,7 @@ AMH,American Homes 4 Rent Common Shares of Beneficial Interest,OTHER
 AMH$G,American Homes 4 Rent Series G cumulative redeemable perpetual preferred shares of beneficial interest,OTHER
 AMH$H,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest,OTHER
 AMHI,American Beacon Aberdeen Municipal High Income ETF,OTHER
+AMIB,Direxion AMZN Defined Income Boost ETF,OTHER
 AMJB,Alerian MLP Index ETN,OTHER
 AMKL,Defiance Daily Target 2X Long AMKR ETF,OTHER
 AMKX,Corgi AMKR 2x Daily ETF,OTHER
@@ -6293,6 +6296,7 @@ BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A S
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,OTHER
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,OTHER
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,OTHER
+BERK,VistaShares Berkshire Select ETF,OTHER
 BERZ,MicroSectors FANG & Innovation -3x Inverse Leveraged ETN,OTHER
 BESF,Bastion Energy ETF,OTHER
 BESS,Bimergen Energy Corporation Common Stock,OTHER
@@ -9297,6 +9301,7 @@ JDIV,JPMorgan Dividend Leaders ETF,OTHER
 JDST,Direxion Daily Junior Gold Miners Index Bear 2X ETF,OTHER
 JDVI,John Hancock Disciplined Value International Select ETF,OTHER
 JDVL,John Hancock Disciplined Value Select ETF,OTHER
+JDVM,John Hancock Disciplined Value Mid Cap Select ETF,OTHER
 JEDI,Defiance Drone and Modern Warfare ETF,OTHER
 JEF,Jefferies Financial Group Inc. Common Stock,OTHER
 JELD,"JELD-WEN Holding, Inc. Common Stock",OTHER
@@ -9437,6 +9442,7 @@ JXI,iShares Global Utilities ETF,OTHER
 JXN,Jackson Financial Inc. Class A Common Stock ,OTHER
 JXN$A,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A",OTHER
 JXX,Janus Henderson Transformational Growth ETF,OTHER
+KACQ.U,"Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant",OTHER
 KAI,Kadant Inc Common Stock,OTHER
 KAIT,KraneShares Asia AI Technology ETF,OTHER
 KAMO,Kensington Credit Opportunities ETF,OTHER
@@ -10096,6 +10102,7 @@ MSGE,Madison Square Garden Entertainment Corp. Class A Common Stock,OTHER
 MSGK,MSG Knickerbockers Corp. Class A Common Stock,OTHER
 MSGR,MSG Rangers Corp. Class A Common Stock,OTHER
 MSI,"Motorola Solutions, Inc. Common Stock",OTHER
+MSIB,Direxion MSFT Defined Income Boost ETF,OTHER
 MSIF,"MSC Income Fund, Inc. Common Stock",OTHER
 MSIX,Corgi MSI 2x Daily ETF,OTHER
 MSLC,Morgan Stanley Pathway Large Cap Equity ETF,OTHER
@@ -10136,6 +10143,7 @@ MTEST,"NYSE Texas, Inc. TEST Common Stock",OTHER
 MTG,MGIC Investment Corporation Common Stock,OTHER
 MTGP,WisdomTree Mortgage Plus Bond Fund,OTHER
 MTH,Meritage Homes Corporation Common Stock,OTHER
+MTLX,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,OTHER
 MTN,"Vail Resorts, Inc. Common Stock",OTHER
 MTNB,"Matinas Biopharma Holdings, Inc. Common Stock",OTHER
 MTNE,CH4 Natural Solutions Corporation Class A Ordinary Shares,OTHER
@@ -12115,6 +12123,7 @@ TAFM,AB Tax-Aware Intermediate Municipal ETF,OTHER
 TAGG,T. Rowe Price QM U.S. Bond ETF,OTHER
 TAGS,Teucrium Agricultural Fund ETV,OTHER
 TAIL,Cambria Tail Risk ETF,OTHER
+TAIV,Transamerica International Equity Active ETF,OTHER
 TAJX,Corgi India 2x Daily ETF,OTHER
 TAK,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),OTHER
 TAL,TAL Education Group American Depositary Shares,OTHER
@@ -13036,6 +13045,7 @@ XC,WisdomTree True Emerging Markets Fund,OTHER
 XCCC,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF,OTHER
 XCEM,Columbia EM Core ex-China ETF,OTHER
 XCHG,AB US Equity ETF,OTHER
+XCLO,PGIM Investment Grade CLO ETF,OTHER
 XCOM,Corgi All Commodities 2x Daily ETF,OTHER
 XCOR,FundX ETF,OTHER
 XDAT,Franklin Exponential Data ETF,OTHER
