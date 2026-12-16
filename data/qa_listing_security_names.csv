@@ -2458,7 +2458,6 @@ IBIT,iShares Bitcoin Trust ETF,NASDAQ
 IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",NASDAQ
 IBOT,VanEck Robotics ETF,NASDAQ
 IBRX,"ImmunityBio, Inc. - Common Stock",NASDAQ
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,NASDAQ
 IBTH,iShares iBonds Dec 2027 Term Treasury ETF,NASDAQ
 IBTI,iShares iBonds Dec 2028 Term Treasury ETF,NASDAQ
 IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,NASDAQ
@@ -2807,9 +2806,6 @@ KOSS,Koss Corporation - Common Stock,NASDAQ
 KPLT,"Katapult Holdings, Inc. - Common Stock",NASDAQ
 KPRX,"Kiora Pharmaceuticals, Inc.  - Common Stock",NASDAQ
 KQQQ,Kurv Technology Titans Select ETF,NASDAQ
-KRAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ
-KRAQU,KRAKacquisition Corp - Unit,NASDAQ
-KRAQW,KRAKacquisition Corp - Warrants,NASDAQ
 KRKR,36Kr Holdings Inc. - American Depositary Shares,NASDAQ
 KRMD,"KORU Medical Systems, Inc. - Common Stock",NASDAQ
 KRNT,Kornit Digital Ltd. - Ordinary Shares,NASDAQ
@@ -3496,6 +3492,9 @@ NSSC,"NAPCO Security Technologies, Inc. - Common Stock",NASDAQ
 NSYS,Nortech Systems Incorporated - Common Stock,NASDAQ
 NTAL,GraniteShares 2x Long NTAP Daily ETF,NASDAQ
 NTAP,"NetApp, Inc. - Common Stock",NASDAQ
+NTAQ,KRAKacquisition Corp - Class A Ordinary Shares,NASDAQ
+NTAQU,KRAKacquisition Corp - Unit,NASDAQ
+NTAQW,KRAKacquisition Corp - Warrants,NASDAQ
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ
 NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ
@@ -5383,6 +5382,7 @@ WLTH,Wealthfront Corporation - Common Stock,NASDAQ
 WMG,Warner Music Group Corp. - Class A Common Stock,NASDAQ
 WMT,Walmart Inc. - Common Stock,NASDAQ
 WNEB,"Western New England Bancorp, Inc. - Common Stock",NASDAQ
+WNTN,Winton Managed Futures ETF,NASDAQ
 WNW,Meiwu Technology Company Limited - Ordinary Shares,NASDAQ
 WOK,WORK Medical Technology Group LTD - Class A Ordinary Shares,NASDAQ
 WOOD,iShares Global Timber & Forestry ETF,NASDAQ
@@ -7346,6 +7346,7 @@ DHSB,Day Hagan Smart Buffer ETF,OTHER
 DHT,"DHT Holdings, Inc.",OTHER
 DHX,"DHI Group, Inc. Common Stock",OTHER
 DHY,UBS Asset Management High Yield Credit Fund Common Stock,OTHER
+DI,Corgi Bloomberg 500 Dividend ETF,OTHER
 DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,OTHER
 DIAL,Columbia Diversified Fixed Income Allocation ETF,OTHER
 DICE,Tema Trading & Prediction Markets ETF,OTHER
@@ -7766,6 +7767,7 @@ EQNR,Equinor ASA,OTHER
 EQS,"Equus Total Return, Inc. Common Stock",OTHER
 EQT,EQT Corporation Common Stock,OTHER
 EQTY,Kovitz Core Equity ETF,OTHER
+EQW,Corgi Bloomberg 500 Equal Weight ETF,OTHER
 EQWL,Invesco S&P 100 Equal Weight ETF,OTHER
 EQX,Equinox Gold Corp. Common Shares,OTHER
 ERC,Allspring Multi-Sector Income Fund Common Stock,OTHER
@@ -8073,7 +8075,10 @@ FITB$K,"Fifth Third Bancorp Depositary Shares each representing a 1/1000th owner
 FITB$M,"Fifth Third Bancorp Depositary Shares Representing a 1/40th Ownership Interest in a Share of 6.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series M",OTHER
 FITE,State Street SPDR S&P Kensho Future Security ETF,OTHER
 FITZ,Fitz-Gerald Must Have Portfolio ETF,OTHER
+FIV,Corgi Bloomberg 500 ETF,OTHER
 FIVA,Fidelity International Value Factor ETF,OTHER
+FIVG,Corgi Bloomberg 500 Growth ETF,OTHER
+FIVV,Corgi Bloomberg 500 Value ETF,OTHER
 FIW,First Trust Water ETF,OTHER
 FIX,"Comfort Systems USA, Inc. Common Stock",OTHER
 FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,OTHER
@@ -8897,7 +8902,6 @@ IAUX.W,"i-80 Gold Corp. Warrants, each warrant exercisable for one Common Share 
 IBCA,iShares iBonds Dec 2035 Term Corporate ETF,OTHER
 IBCB,iShares iBonds Dec 2036 Term Corporate ETF,OTHER
 IBD,Inspire Corporate Bond ETF,OTHER
-IBDR,iShares iBonds Dec 2026 Term Corporate ETF,OTHER
 IBDS,iShares iBonds Dec 2027 Term Corporate ETF,OTHER
 IBDT,iShares iBonds Dec 2028 Term Corporate ETF,OTHER
 IBDU,iShares iBonds Dec 2029 Term Corporate ETF,OTHER
@@ -8907,7 +8911,6 @@ IBDX,iShares iBonds Dec 2032 Term Corporate ETF,OTHER
 IBDY,iShares iBonds Dec 2033 Term Corporate ETF,OTHER
 IBDZ,iShares iBonds Dec 2034 Term Corporate ETF,OTHER
 IBFR,Innovator International Developed Managed 10 Buffer ETF,OTHER
-IBHF,iShares iBonds 2026 Term High Yield and Income ETF,OTHER
 IBHG,iShares iBonds 2027 Term High Yield and Income ETF,OTHER
 IBHH,iShares iBonds 2028 Term High Yield and Income ETF,OTHER
 IBHI,iShares iBonds 2029 Term High Yield and Income ETF,OTHER
@@ -9161,6 +9164,7 @@ ISCF,iShares International Small-Cap Equity Factor ETF,OTHER
 ISCG,iShares Morningstar Small-Cap Growth ETF,OTHER
 ISCV,iShares Morningstar Small-Cap Value ETF,OTHER
 ISD,"PGIM High Yield Bond Fund, Inc.",OTHER
+ISEM,IncomeQ Semiconductor Premium Income ETF,OTHER
 ISEP,Innovator International Developed Power Buffer ETF  September,OTHER
 ISMD,Inspire Small/Mid Cap ETF,OTHER
 ISMF,iShares Managed Futures Active ETF,OTHER
@@ -9460,6 +9464,7 @@ KDEC,Innovator U.S. Small Cap Power Buffer ETF - December,OTHER
 KDEF,PLUS Korea Defense Industry Index ETF,OTHER
 KDRN,Kingsbarn Tactical Bond ETF,OTHER
 KDVD,Keeley Dividend ETF,OTHER
+KEI,Kayne Energy Equity ETF,OTHER
 KEMQ,KraneShares Public-Private Emerging Markets Internet and Technology ETF,OTHER
 KEMX,KraneShares MSCI Emerging Markets ex China Index ETF,OTHER
 KEN,Kenon Holdings Ltd. Ordinary Shares,OTHER
@@ -9479,6 +9484,7 @@ KFRC,"Kforce, Inc. Common Stock",OTHER
 KFY,Korn Ferry Common Stock,OTHER
 KGC,Kinross Gold Corporation Common Stock,OTHER
 KGLD,Kurv Gold Enhanced Income ETF,OTHER
+KGRD,Kayne Power Equity ETF,OTHER
 KGRN,KraneShares MSCI China Clean Technology Index ETF,OTHER
 KGS,"Kodiak Gas Services, Inc. Common Stock",OTHER
 KHC,The Kraft Heinz Company Common Stock,OTHER
@@ -9692,6 +9698,7 @@ LNG,"Cheniere Energy, Inc. Common Stock",OTHER
 LNGX,Global X U.S. Natural Gas ETF,OTHER
 LNN,Lindsay Corporation Common Stock,OTHER
 LNOK,Defiance Daily Target 2X Long NOK ETF,OTHER
+LO,Corgi Bloomberg U.S. Low Volatility ETF,OTHER
 LOAR,Loar Holdings Inc. Common Stock,OTHER
 LOB,"Live Oak Bancshares, Inc. Common Stock",OTHER
 LOB$A,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock",OTHER
@@ -9835,6 +9842,7 @@ MBSD,Northern Trust Disciplined Duration MBS ETF,OTHER
 MBSF,Regan Floating Rate MBS ETF,OTHER
 MBSX,Regan Fixed Rate MBS ETF,OTHER
 MC,Moelis & Company Class A Common Stock,OTHER
+MCA,Corgi Bloomberg U.S. Mid Cap ETF,OTHER
 MCB,Metropolitan Bank Holding Corp. Common Stock,OTHER
 MCD,McDonald's Corporation Common Stock,OTHER
 MCH,Matthews China Active ETF,OTHER
@@ -10026,6 +10034,7 @@ MOG.A,Moog Inc. Class A Common Stock,OTHER
 MOG.B,Moog Inc. Class B Common Stock,OTHER
 MOGU,MOGU Inc. American Depositary Shares (each  representing 25 Class A Ordinary Shares),OTHER
 MOH,Molina Healthcare Inc Common Stock,OTHER
+MOME,Corgi Bloomberg U.S. Momentum ETF,OTHER
 MOO,VanEck Agribusiness ETF,OTHER
 MORT,VanEck Mortgage REIT Income ETF,OTHER
 MOS,Mosaic Company (The) Common Stock,OTHER
@@ -10148,6 +10157,7 @@ MUFG,"Mitsubishi UFJ Financial Group, Inc. Common Stock",OTHER
 MUG,Leverage Shares 2X Long MU Daily ETF,OTHER
 MUIB,Direxion MU Defined Income Boost ETF,OTHER
 MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock",OTHER
+MUL,Corgi Bloomberg U.S. Multifactor ETF,OTHER
 MUNA,Northern Trust 2030 Tax-Exempt Distributing Ladder ETF,OTHER
 MUNB,Northern Trust 2035 Tax-Exempt Distributing Ladder ETF,OTHER
 MUNC,Northern Trust 2045 Tax-Exempt Distributing Ladder ETF,OTHER
@@ -10584,6 +10594,7 @@ ONTO,Onto Innovation Inc. Common Stock,OTHER
 ONTX,Corgi ONTO 2x Daily ETF,OTHER
 ONX,Tradr 2X Long ON Daily ETF,OTHER
 OOMA,"Ooma, Inc. Common Stock",OTHER
+OOOO,Corgi Bloomberg 3000 ETF,OTHER
 OOSP,Obra Opportunistic Structured Products ETF,OTHER
 OPER,ETF ClearShares Ultra-Short Maturity ETF,OTHER
 OPEX,Tradr 2X Long OPEN Daily ETF,OTHER
@@ -11168,6 +11179,7 @@ QTOC,Innovator Growth Accelerated Plus ETF - October,OTHER
 QTPI,North Square RCIM Tax-Advantaged Preferred and Income Securities ETF,OTHER
 QTUP,Defiance Long Pure Quantum ETF,OTHER
 QTWO,"Q2 Holdings, Inc. Common Stock",OTHER
+QU,Corgi Bloomberg U.S. Quality ETF,OTHER
 QUA,Corgi QBTS 2x Daily ETF,OTHER
 QUAD,"Quad Graphics, Inc Class A Common Stock",OTHER
 QUAL,iShares MSCI USA Quality Factor ETF,OTHER
@@ -11660,6 +11672,7 @@ SGDJ,Sprott Junior Gold Miners ETF,OTHER
 SGDM,Sprott Gold Miners ETF,OTHER
 SGHC,Super Group (SGHC) Limited Ordinary Shares,OTHER
 SGI,Somnigroup International Inc. Common Stock,OTHER
+SGIV,Significance Capital Enhanced Alpha ETF,OTHER
 SGLC,SGI U.S. Large Cap Core ETF,OTHER
 SGOL,abrdn Physical Gold Shares ETF,OTHER
 SGOV,iShares 0-3 Month Treasury Bond ETF,OTHER
@@ -12322,6 +12335,7 @@ TONT,Graf Global Corp. Class A ordinary shares,OTHER
 TONT.U,"Graf Global Corp. Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant",OTHER
 TONT.W,"Graf Global Corp. Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",OTHER
 TOON,"Kartoon Studios, Inc. Common Stock",OTHER
+TOOO,Corgi Bloomberg 2000 ETF,OTHER
 TOPC,iShares S&P 500 3% Capped ETF,OTHER
 TOPP,Toppoint Holdings Inc. Common Stock,OTHER
 TOPS,"TOP Ships, Inc. Common Stock",OTHER
@@ -12992,6 +13006,7 @@ WTV,WisdomTree U.S. Value Fund,OTHER
 WU,Western Union Company (The) Common Stock,OTHER
 WUGI,AXS Esoterica NextG Economy ETF,OTHER
 WULX,Tradr 2X Long WULF Daily ETF,OTHER
+WUN,Corgi Bloomberg U.S. 100 ETF,OTHER
 WWJD,Inspire International ETF,OTHER
 WWR,"Westwater Resources, Inc. Common Stock",OTHER
 WWW,"Wolverine World Wide, Inc. Common Stock",OTHER

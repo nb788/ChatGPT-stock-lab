@@ -1,7 +1,7 @@
 {
-  "built_at_utc": "2026-12-15T07:52:45.850983+00:00",
-  "generator_git_sha": "bd5ae16800e2e914a088940c56131d17a3c8dc71",
-  "generator_run_id": "49491739528",
+  "built_at_utc": "2026-12-16T04:51:06.288699+00:00",
+  "generator_git_sha": "86514a8e4312d6da93d2f7351cca55d4a1a72cf5",
+  "generator_run_id": "49721265763",
   "generator_run_attempt": "1",
   "source_companyfacts": "https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip",
   "source_companyfacts_sha256": "0cb80d566181773595da1d759d5ccd6b209616644c31b44444d470e7f4ea1e4c",
