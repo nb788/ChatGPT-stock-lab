@@ -585,9 +585,6 @@ BBUL,GraniteShares 2x Long BB Daily ETF,NASDAQ
 BCAL,California BanCorp - Common Stock,NASDAQ
 BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ
-BCCQU,Bleichroeder Acquisition Corp. III - Units,NASDAQ
-BCCQW,Bleichroeder Acquisition Corp. III - Warrant,NASDAQ
 BCDA,"BioCardia, Inc. - Common Stock",NASDAQ
 BCFN,Baron Financials ETF,NASDAQ
 BCG,"Binah Capital Group, Inc. - Common Stock",NASDAQ
@@ -776,7 +773,6 @@ BPYPM,"Brookfield Property Partners L.P. - 6.25% Class A Cumulative Redeemable P
 BPYPN,"Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3",NASDAQ
 BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2",NASDAQ
 BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,NASDAQ
-BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ
 BRAI,Braiin Limited - Common Stock,NASDAQ
 BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ
 BRCB,"Black Rock Coffee Bar, Inc. - Class A Common Stock",NASDAQ
@@ -2620,6 +2616,9 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ
 IPW,iPower Inc. - Common Stock,NASDAQ
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ
 IPX,IperionX Limited - American Depositary Share,NASDAQ
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ
+IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ
+IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,NASDAQ
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ
 IQGR,Astoria International Quality Growth Kings ETF,NASDAQ
 IQMX,IQM Quantum Computers Oyj - American Depositary Shares,NASDAQ
@@ -3571,6 +3570,7 @@ OABIW,"OmniAb, Inc. - Warrant",NASDAQ
 OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,NASDAQ
 OACCU,Oaktree Acquisition Corp. III Life Sciences - Unit,NASDAQ
 OACCW,Oaktree Acquisition Corp. III Life Sciences - Warrant,NASDAQ
+OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ
 OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,NASDAQ
 OBAI,"Our Bond, Inc. - Common Stock",NASDAQ
 OBAWU,Oxley Bridge Acquisition Limited - Unit,NASDAQ
@@ -4152,7 +4152,6 @@ QXQ,SGI Enhanced Nasdaq-100 ETF,NASDAQ
 QYLD,Global X NASDAQ 100 Covered Call ETF,NASDAQ
 QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,NASDAQ
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,NASDAQ
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ
 RACV,Research Alliance Corporation V - Ordinary Shares,NASDAQ
 RADD,AB US Research Advanced ETF,NASDAQ
@@ -5785,7 +5784,7 @@ AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,OTHER
 AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share",OTHER
 AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right",OTHER
 AIM,AIM ImmunoTech Inc. Common Stock,OTHER
-AIN,Albany International Corporation Common Stock,OTHER
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock",OTHER
 AINP,Allspring Income Plus ETF,OTHER
 AINT,FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF,OTHER
 AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,OTHER
@@ -5862,13 +5861,11 @@ AMH$H,American Homes 4 Rent Series H cumulative redeemable perpetual Preferred S
 AMHI,American Beacon Aberdeen Municipal High Income ETF,OTHER
 AMIB,Direxion AMZN Defined Income Boost ETF,OTHER
 AMJB,Alerian MLP Index ETN,OTHER
-AMKL,Defiance Daily Target 2X Long AMKR ETF,OTHER
 AMKX,Corgi AMKR 2x Daily ETF,OTHER
 AMLP,Alerian MLP ETF,OTHER
 AMMO,VistaShares Defense Supercycle ETF,OTHER
 AMN,AMN Healthcare Services Inc,OTHER
 AMP,"Ameriprise Financial, Inc. Common Stock",OTHER
-AMPU,Defiance Daily Target 2X Long AMPX ETF,OTHER
 AMPX,"Amprius Technologies, Inc. Common Stock",OTHER
 AMPX.W,"Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share",OTHER
 AMPY,Amplify Energy Corp. Common Stock,OTHER
@@ -6029,7 +6026,6 @@ ASSX,T-REX 2X Long ASST Daily Target ETF,OTHER
 ASTG,Leverage Shares 2X Long ASTS Daily ETF,OTHER
 ASTT,Corgi ASTS 2x Daily ETF,OTHER
 ASTX,Tradr 2X Long ASTS Daily ETF,OTHER
-ASTY,Defiance Daily Target 2X Long ASTS ETF,OTHER
 ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ",OTHER
 AT,Defiance Robotics Actuators ETF,OTHER
 ATCL,REX Autocallable Income ETF,OTHER
@@ -6281,9 +6277,8 @@ BEMB,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF,OTHER
 BEMD,BNY Mellon Emerging Markets Debt ETF,OTHER
 BEN,"Franklin Templeton, Inc. Common Stock",OTHER
 BENJ,Horizon Landmark ETF,OTHER
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,OTHER
-BEP$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",OTHER
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,OTHER
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,OTHER
+BEPF$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",OTHER
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,OTHER
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,OTHER
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,OTHER
@@ -6637,7 +6632,6 @@ C$N,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Secur
 C$R,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II",OTHER
 CAAA,First Trust AAA CMBS ETF,OTHER
 CAAP,Corporacion America Airports SA Common Shares,OTHER
-CABO,"Cable One, Inc. Common Stock",OTHER
 CACI,"CACI International, Inc. Class A Common Stock",OTHER
 CAF,Morgan Stanley China A Share Fund Inc. Common Stock,OTHER
 CAFX,Congress Intermediate Bond ETF,OTHER
@@ -9760,7 +9754,6 @@ LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordin
 LVHI,Franklin International Low Volatility High Dividend Index ETF,OTHER
 LVLN,State Street SPDR S&P Leveraged Loan ETF,OTHER
 LVS,Las Vegas Sands Corp. Common Stock,OTHER
-LVWR,"LiveWire Group, Inc. Common Stock",OTHER
 LW,"Lamb Weston Holdings, Inc. Common Stock ",OTHER
 LWLX,Tradr 2X Long LWLG Daily ETF,OTHER
 LXU,"LSB Industries, Inc. Common Stock",OTHER
@@ -10615,7 +10608,6 @@ OSCV,Opus Small Cap Value ETF,OTHER
 OSEA,Harbor International Compounders ETF,OTHER
 OSG,"Octave Specialty Group, Inc. Common Stock",OTHER
 OSK,Oshkosh Corporation (Holding Company)Common Stock,OTHER
-OSSL,Defiance Daily Target 2X Long OSS ETF,OTHER
 OSTX,OS Therapies Incorporated Common Stock,OTHER
 OTAI,Starlink AI Acquisition Corporation Ordinary Shares,OTHER
 OTAI.R,"Starlink AI Acquisition Corporation Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share",OTHER
@@ -11443,6 +11435,7 @@ RWO,State Street SPDR Dow Jones Global Real Estate ETF,OTHER
 RWR,State Street SPDR Dow Jones REIT ETF,OTHER
 RWT,"Redwood Trust, Inc. Common Stock",OTHER
 RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",OTHER
+RWT$B,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",OTHER
 RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029",OTHER
 RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029",OTHER
 RWTP,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030",OTHER
@@ -12695,7 +12688,6 @@ VEGI,iShares MSCI Agriculture Producers ETF,OTHER
 VEGN,US Vegan Climate ETF,OTHER
 VEGX,International Vegan Climate ETF,OTHER
 VEL,"Velocity Financial, Inc. Common Stock",OTHER
-VELL,Defiance Daily Target 2X Long VELO ETF,OTHER
 VEM,Virtus Emerging Markets Dividend ETF,OTHER
 VEMB,Vanguard Emerging Markets Bond Active ETF,OTHER
 VEMY,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,OTHER
@@ -13001,7 +12993,6 @@ WWW,"Wolverine World Wide, Inc. Common Stock",OTHER
 WX,Corgi All World 2x Daily ETF,OTHER
 WXET,Teucrium 2x Daily Wheat ETF,OTHER
 WY,Weyerhaeuser Company Common Stock,OTHER
-WYFL,Defiance Daily Target 2X Long WYFI ETF,OTHER
 WYY,WidePoint Corporation Common Stock,OTHER
 XA,Corgi AI Cybersecurity ETF,OTHER
 XAGG,Eaton Vance Income Opportunities ETF,OTHER
